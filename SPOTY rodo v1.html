@@ -1,0 +1,2212 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SPOTY FPV — Roadmapa Aktywacji Portalu (RODO 2027)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --brand-orange: #FF6840;
+      --brand-orange-dark: #E0502A;
+      --brand-orange-med: #FFA48C;
+      --brand-orange-light: #FFD9CE;
+      --brand-orange-tint: rgba(255, 104, 64, 0.12);
+      --brand-amber: #FBAE40;
+      --brand-amber-soft: rgba(251, 174, 64, 0.16);
+      --brand-crimson: #C00000;
+
+      --charcoal: #262626;
+      --black: #000000;
+      --ink: #262626;
+      --ink-secondary: #666666;
+      --ink-muted: #969696;
+      --border: #E0E0E0;
+      --border-strong: #BCBCBC;
+      --surface: #FFFFFF;
+      --surface-alt: #F6F6F6;
+      --bg: #F2F2F2;
+
+      --radius-sm: 6px;
+      --radius: 10px;
+      --radius-lg: 14px;
+      --shadow-sm: 0 1px 2px rgba(38, 38, 38, 0.06);
+      --shadow: 0 4px 14px rgba(38, 38, 38, 0.08);
+      --shadow-lg: 0 12px 32px rgba(38, 38, 38, 0.16);
+
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-5: 20px;
+      --space-6: 24px;
+      --space-8: 32px;
+
+      --font: "Noto Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font);
+      font-weight: 500;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, input, select {
+      font-family: inherit;
+    }
+
+    /* Header */
+    .site-header {
+      background: var(--charcoal);
+      color: #FFFFFF;
+      border-top: 4px solid var(--brand-orange);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+    }
+
+    .header-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: var(--space-4);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: var(--space-4);
+      min-width: 0;
+    }
+
+    .brand-badge {
+      background: var(--brand-orange);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.08em;
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      flex-shrink: 0;
+      line-height: 1;
+    }
+
+    .brand-divider {
+      width: 1px;
+      height: 34px;
+      background: rgba(255, 255, 255, 0.22);
+      flex-shrink: 0;
+    }
+
+    .title-block {
+      min-width: 0;
+    }
+
+    .site-title {
+      margin: 0;
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #FFFFFF;
+      line-height: 1.2;
+    }
+
+    .site-subtitle {
+      margin: 2px 0 0;
+      font-size: 0.84rem;
+      font-weight: 400;
+      color: var(--border);
+    }
+
+    .disclaimer-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(251, 174, 64, 0.14);
+      border: 1px solid rgba(251, 174, 64, 0.45);
+      color: #FFE4B8;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 500;
+    }
+
+    .disclaimer-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--brand-amber);
+      flex-shrink: 0;
+    }
+
+    /* Main Container */
+    .main-wrap {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: var(--space-5) var(--space-4) var(--space-8);
+    }
+
+    /* Toolbar */
+    .toolbar-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      padding: var(--space-4);
+      margin-bottom: var(--space-5);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+
+    .toolbar-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-3);
+    }
+
+    .view-tabs {
+      display: inline-flex;
+      flex-wrap: wrap;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 3px;
+      gap: 3px;
+    }
+
+    .view-tab {
+      border: none;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .view-tab:hover {
+      color: var(--ink);
+    }
+
+    .view-tab.active {
+      background: var(--charcoal);
+      color: #FFFFFF;
+    }
+
+    .view-tab:focus-visible,
+    .filter-chip:focus-visible,
+    .milestone-bar:focus-visible,
+    .wave-header-btn:focus-visible,
+    .premvp-bar:focus-visible,
+    .pi-btn:focus-visible,
+    .legend-item:focus-visible {
+      outline: 2px solid var(--brand-orange);
+      outline-offset: 2px;
+    }
+
+    .search-box {
+      position: relative;
+      flex: 1 1 240px;
+      max-width: 360px;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 8px 34px 8px 12px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font-size: 0.86rem;
+      color: var(--ink);
+      background: var(--surface);
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--brand-orange);
+      box-shadow: 0 0 0 3px rgba(255, 104, 64, 0.18);
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      font-size: 1rem;
+      cursor: pointer;
+      padding: 2px 5px;
+      display: none;
+    }
+
+    .search-clear.visible {
+      display: block;
+    }
+
+    .toolbar-filters {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-3);
+      padding-top: var(--space-3);
+      border-top: 1px solid var(--border);
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .filter-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-secondary);
+      margin-right: 2px;
+    }
+
+    .filter-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.8rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-chip:hover {
+      border-color: var(--charcoal);
+      background: var(--surface-alt);
+    }
+
+    .filter-chip.active {
+      background: var(--brand-orange);
+      border-color: var(--brand-orange);
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+
+    .swatch {
+      width: 11px;
+      height: 11px;
+      border-radius: 3px;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .swatch-rodo { background: #000000; border: 1px solid #000000; }
+    .swatch-tech { background: #FFFFFF; border: 1.5px solid var(--charcoal); }
+    .swatch-policy { background: #E0E0E0; border: 1px solid var(--border-strong); }
+
+    .prio-dot {
+      width: 16px;
+      height: 16px;
+      border-radius: 3px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.68rem;
+      font-weight: 700;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .prio-O { background: var(--brand-orange-light); color: var(--charcoal); }
+    .prio-W { background: var(--brand-orange-med); color: var(--charcoal); }
+    .prio-K { background: var(--brand-orange); color: #FFFFFF; }
+
+    .filter-select {
+      padding: 5px 10px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .filter-select:focus {
+      outline: none;
+      border-color: var(--brand-orange);
+    }
+
+    .btn-reset {
+      margin-left: auto;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-alt);
+      color: var(--ink);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      display: none;
+    }
+
+    .btn-reset.visible {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .btn-reset:hover {
+      background: var(--border);
+    }
+
+    .filter-status {
+      font-size: 0.8rem;
+      color: var(--ink-secondary);
+      margin-left: auto;
+    }
+
+    /* Priorities strip above timeline */
+    .priorities-strip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--brand-amber);
+      border-radius: var(--radius);
+      padding: var(--space-3) var(--space-4);
+      margin-bottom: var(--space-4);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-4);
+    }
+
+    .priorities-strip-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--charcoal);
+      white-space: nowrap;
+    }
+
+    .priorities-strip-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      font-size: 0.8rem;
+      color: var(--ink-secondary);
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .priorities-strip-items li::before {
+      content: "•";
+      color: var(--brand-orange);
+      font-weight: 700;
+      margin-right: 6px;
+    }
+
+    /* Timeline Roadmap Card */
+    .roadmap-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .scroll-hint {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px var(--space-4);
+      background: var(--surface-alt);
+      border-bottom: 1px solid var(--border);
+      font-size: 0.78rem;
+      color: var(--ink-secondary);
+    }
+
+    .roadmap-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      position: relative;
+    }
+
+    .roadmap-board {
+      min-width: 1140px;
+      padding: var(--space-5) var(--space-5) var(--space-4);
+      position: relative;
+    }
+
+    .track-row {
+      display: grid;
+      grid-template-columns: 165px 1fr;
+      gap: var(--space-3);
+      align-items: stretch;
+      margin-bottom: 8px;
+    }
+
+    .track-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--charcoal);
+      display: flex;
+      align-items: center;
+      padding-right: 6px;
+      line-height: 1.25;
+    }
+
+    .track-canvas {
+      position: relative;
+      min-height: 28px;
+    }
+
+    /* Lifecycle Track */
+    .lifecycle-banner {
+      position: absolute;
+      top: 0;
+      height: 24px;
+      background: var(--brand-orange);
+      color: #FFFFFF;
+      font-size: 0.74rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 4px;
+      letter-spacing: 0.01em;
+    }
+
+    .lifecycle-stages-canvas {
+      position: relative;
+      height: 46px;
+    }
+
+    .stage-bar {
+      position: absolute;
+      top: 0;
+      height: 26px;
+      background: #FF9477;
+      color: #FFFFFF;
+      font-size: 0.73rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 4px;
+      padding: 0 8px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .stage-bar.global {
+      background: #FF7E5C;
+    }
+
+    .dp-gate {
+      position: absolute;
+      top: 5px;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      z-index: 5;
+    }
+
+    .dp-diamond {
+      width: 16px;
+      height: 16px;
+      background: var(--brand-amber);
+      border: 2px solid #FFFFFF;
+      transform: rotate(45deg);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+    }
+
+    .dp-label {
+      margin-top: 4px;
+      font-size: 0.67rem;
+      font-weight: 700;
+      color: var(--charcoal);
+      background: var(--surface);
+      padding: 0 4px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+
+    /* PI / Quarters Track */
+    .pi-canvas {
+      position: relative;
+      height: 28px;
+    }
+
+    .pi-btn {
+      position: absolute;
+      top: 0;
+      height: 28px;
+      border: none;
+      background: var(--charcoal);
+      color: #FFFFFF;
+      font-size: 0.74rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 50%, calc(100% - 8px) 100%, 0 100%, 6px 50%);
+      padding: 0 10px;
+      transition: background 0.15s ease;
+    }
+
+    .pi-btn:first-child {
+      clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 50%, calc(100% - 8px) 100%, 0 100%);
+    }
+
+    .pi-btn:hover {
+      background: #404040;
+    }
+
+    .pi-btn.active {
+      background: var(--brand-amber);
+      color: var(--charcoal);
+      font-weight: 700;
+    }
+
+    /* Months Row */
+    .months-grid {
+      display: grid;
+      grid-template-columns: repeat(10, 1fr);
+      gap: 3px;
+    }
+
+    .month-cell {
+      background: var(--brand-orange);
+      color: #FFFFFF;
+      text-align: center;
+      padding: 5px 2px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      border-radius: 3px;
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .month-cell.today-col {
+      background: var(--charcoal);
+    }
+
+    .month-cell .yr {
+      font-size: 0.62rem;
+      font-weight: 500;
+      opacity: 0.88;
+    }
+
+    /* Body with Freeze/Audit Overlays */
+    .timeline-body {
+      position: relative;
+    }
+
+    .holiday-layer {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .holiday-band {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      background: repeating-linear-gradient(
+        -45deg,
+        rgba(255, 104, 64, 0.08),
+        rgba(255, 104, 64, 0.08) 6px,
+        rgba(255, 104, 64, 0.14) 6px,
+        rgba(255, 104, 64, 0.14) 12px
+      );
+      border-left: 1px dashed rgba(255, 104, 64, 0.4);
+      border-right: 1px dashed rgba(255, 104, 64, 0.4);
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding-top: 4px;
+    }
+
+    .holiday-tag {
+      font-size: 0.63rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--brand-orange-dark);
+      background: rgba(255, 255, 255, 0.9);
+      padding: 2px 5px;
+      border-radius: 3px;
+    }
+
+    /* Pre-MVP / Today Track */
+    .premvp-row {
+      background: var(--surface-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 0;
+      margin: 8px 0 12px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .premvp-canvas {
+      position: relative;
+      height: 58px;
+    }
+
+    .premvp-bar {
+      position: absolute;
+      height: 24px;
+      border-radius: 4px;
+      border: 1px solid transparent;
+      font-size: 0.74rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 9px;
+      cursor: pointer;
+      transition: transform 0.14s ease, box-shadow 0.14s ease, opacity 0.15s ease;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .premvp-bar:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+      z-index: 6;
+    }
+
+    .premvp-bar.scope-rodo { background: var(--black); color: #FFFFFF; }
+    .premvp-bar.scope-tech { background: #FFFFFF; color: var(--charcoal); border-color: var(--charcoal); }
+    .premvp-bar.scope-policy { background: var(--border); color: var(--charcoal); border-color: var(--border-strong); }
+    .premvp-bar.dimmed { opacity: 0.22; }
+
+    /* Phase Columns */
+    .waves-canvas {
+      position: relative;
+      min-height: 360px;
+      z-index: 2;
+    }
+
+    .wave-col {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      display: flex;
+      flex-direction: column;
+      z-index: 3;
+    }
+
+    .golive-row {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 4px;
+      height: 22px;
+      margin-bottom: 4px;
+      padding-right: 2px;
+    }
+
+    .golive-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--brand-crimson);
+      flex-shrink: 0;
+      box-shadow: 0 0 0 2px rgba(192, 0, 0, 0.18);
+    }
+
+    .golive-text {
+      font-size: 0.68rem;
+      font-weight: 700;
+      color: var(--brand-crimson);
+      white-space: nowrap;
+    }
+
+    .wave-box {
+      flex: 1;
+      background: rgba(255, 255, 255, 0.96);
+      border: 1.5px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 6px 7px 8px;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .wave-box.highlighted {
+      border-color: var(--brand-orange);
+      box-shadow: 0 0 0 2px rgba(255, 104, 64, 0.2);
+    }
+
+    .wave-header-btn {
+      width: 100%;
+      border: none;
+      background: transparent;
+      padding: 3px 4px 6px;
+      margin-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      cursor: pointer;
+      text-align: left;
+      border-radius: 4px 4px 0 0;
+    }
+
+    .wave-header-btn:hover {
+      background: var(--surface-alt);
+    }
+
+    .wave-name {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--charcoal);
+    }
+
+    .wave-period-mini {
+      font-size: 0.68rem;
+      color: var(--ink-secondary);
+      font-weight: 500;
+    }
+
+    .wave-milestones-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      flex: 1;
+    }
+
+    /* Milestone Bars */
+    .milestone-bar {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 8px;
+      border-radius: 5px;
+      border: 1px solid transparent;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: left;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, opacity 0.15s ease;
+      position: relative;
+      min-height: 32px;
+    }
+
+    .milestone-bar:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.16);
+      z-index: 8;
+    }
+
+    .milestone-bar.scope-rodo {
+      background: var(--black);
+      color: #FFFFFF;
+      border-color: var(--black);
+    }
+
+    .milestone-bar.scope-tech {
+      background: #FFFFFF;
+      color: var(--charcoal);
+      border-color: var(--charcoal);
+    }
+
+    .milestone-bar.scope-policy {
+      background: var(--border);
+      color: var(--charcoal);
+      border-color: var(--border-strong);
+    }
+
+    .milestone-bar.dimmed {
+      opacity: 0.2;
+    }
+
+    .milestone-bar.match-highlight {
+      box-shadow: 0 0 0 2px var(--brand-amber);
+    }
+
+    .milestone-name-text {
+      flex: 1;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .dep-tag {
+      font-size: 0.61rem;
+      font-weight: 700;
+      padding: 1px 4px;
+      border-radius: 3px;
+      background: var(--brand-amber);
+      color: var(--charcoal);
+      flex-shrink: 0;
+    }
+
+    /* Compliance % Footer inside each Phase */
+    .wave-users-footer {
+      margin-top: 8px;
+      padding-top: 6px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .users-pct-text {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--charcoal);
+    }
+
+    .users-bar-track {
+      height: 5px;
+      background: var(--border);
+      border-radius: 999px;
+      margin-top: 4px;
+      overflow: hidden;
+    }
+
+    .users-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--brand-amber), var(--brand-orange));
+      border-radius: 999px;
+    }
+
+    /* Team & Focus Bottom Track */
+    .team-track-wrap {
+      margin-top: 14px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    .team-canvas {
+      position: relative;
+      height: 104px;
+    }
+
+    .team-phase {
+      position: absolute;
+      top: 0;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      padding-right: 4px;
+    }
+
+    .team-banner {
+      background: var(--brand-orange);
+      color: #FFFFFF;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 5px 7px;
+      border-radius: 4px 4px 0 0;
+      text-align: center;
+      min-height: 34px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 1.2;
+    }
+
+    .team-focus {
+      flex: 1;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-top: none;
+      border-radius: 0 0 4px 4px;
+      padding: 6px 7px;
+      font-size: 0.69rem;
+      color: var(--ink-secondary);
+      line-height: 1.3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    /* Legend & Footnote Footer */
+    .legend-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+      padding: var(--space-4) var(--space-5);
+      background: var(--surface-alt);
+      border-top: 1px solid var(--border);
+      font-size: 0.78rem;
+      color: var(--ink-secondary);
+    }
+
+    .legend-groups {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-5);
+    }
+
+    .legend-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .legend-title {
+      font-weight: 700;
+      color: var(--charcoal);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 4px;
+      padding: 2px 6px;
+      color: var(--ink);
+      font-size: 0.78rem;
+      cursor: pointer;
+    }
+
+    .legend-item:hover {
+      background: var(--border);
+    }
+
+    /* Directory & Data Map Sections */
+    .tab-section {
+      display: none;
+    }
+
+    .tab-section.active {
+      display: block;
+    }
+
+    .directory-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      margin-bottom: var(--space-5);
+    }
+
+    .directory-card-header {
+      padding: var(--space-4) var(--space-5);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-3);
+      background: var(--surface-alt);
+    }
+
+    .directory-card-title {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--charcoal);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table.dir-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+    }
+
+    table.dir-table th {
+      text-align: left;
+      padding: 11px 14px;
+      background: var(--charcoal);
+      color: #FFFFFF;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+      user-select: none;
+    }
+
+    table.dir-table th[data-sort] {
+      cursor: pointer;
+    }
+
+    table.dir-table th[data-sort]:hover {
+      background: #3a3a3a;
+    }
+
+    table.dir-table td {
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: middle;
+    }
+
+    table.dir-table tbody tr {
+      transition: background 0.12s ease;
+    }
+
+    table.dir-table.clickable tbody tr {
+      cursor: pointer;
+    }
+
+    table.dir-table tbody tr:hover {
+      background: rgba(251, 174, 64, 0.12);
+    }
+
+    .scope-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 9px;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .scope-pill.scope-rodo { background: var(--black); color: #FFFFFF; }
+    .scope-pill.scope-tech { background: #FFFFFF; color: var(--charcoal); border: 1.5px solid var(--charcoal); }
+    .scope-pill.scope-policy { background: var(--border); color: var(--charcoal); border: 1px solid var(--border-strong); }
+
+    .premvp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: var(--space-4);
+      padding: var(--space-4) var(--space-5);
+    }
+
+    .premvp-card {
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--brand-orange);
+      border-radius: var(--radius-sm);
+      padding: var(--space-4);
+      background: var(--surface);
+      cursor: pointer;
+      transition: box-shadow 0.15s ease, transform 0.15s ease;
+    }
+
+    .premvp-card:hover {
+      box-shadow: var(--shadow);
+      transform: translateY(-2px);
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: var(--space-8) var(--space-4);
+      color: var(--ink-secondary);
+    }
+
+    .empty-state h3 {
+      margin: 0 0 6px;
+      color: var(--charcoal);
+      font-size: 1rem;
+    }
+
+    /* Detail Drawer Modal */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(38, 38, 38, 0.52);
+      z-index: 80;
+      display: none;
+      align-items: center;
+      justify-content: flex-end;
+    }
+
+    .drawer-backdrop.open {
+      display: flex;
+    }
+
+    .drawer-panel {
+      width: 100%;
+      max-width: 470px;
+      height: 100%;
+      background: var(--surface);
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      flex-direction: column;
+      overflow-y: auto;
+      animation: slideIn 0.2s ease-out;
+    }
+
+    @keyframes slideIn {
+      from { transform: translateX(30px); opacity: 0.7; }
+      to { transform: translateX(0); opacity: 1; }
+    }
+
+    .drawer-header {
+      background: var(--charcoal);
+      color: #FFFFFF;
+      padding: var(--space-5);
+      border-top: 4px solid var(--brand-orange);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: var(--space-3);
+    }
+
+    .drawer-kicker {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--brand-amber);
+      margin-bottom: 4px;
+    }
+
+    .drawer-title {
+      margin: 0;
+      font-size: 1.28rem;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .drawer-close {
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: transparent;
+      color: #FFFFFF;
+      width: 32px;
+      height: 32px;
+      border-radius: 6px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .drawer-close:hover {
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    .drawer-body {
+      padding: var(--space-5);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+
+    .detail-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-3);
+    }
+
+    .detail-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+    }
+
+    .detail-box.full {
+      grid-column: 1 / -1;
+    }
+
+    .detail-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-secondary);
+      margin-bottom: 4px;
+    }
+
+    .detail-value {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--charcoal);
+    }
+
+    .drawer-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    @media (max-width: 768px) {
+      .header-inner {
+        padding: var(--space-3) var(--space-4);
+      }
+      .site-title {
+        font-size: 1.05rem;
+      }
+      .detail-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-group">
+        <div class="brand-badge">SPOTY</div>
+        <div class="brand-divider" aria-hidden="true"></div>
+        <div class="title-block">
+          <h1 class="site-title" id="appTitle">SPOTY FPV — Roadmapa Aktywacji Portalu (RODO 2027)</h1>
+          <p class="site-subtitle" id="appSubtitle">Priorytety RODO i Prywatności do uruchomienia portalu dla pilotów FPV: Supabase EU, OAuth, EXIF, AI, CMP i Stripe</p>
+        </div>
+      </div>
+      <div class="disclaimer-pill" role="note">
+        <span class="disclaimer-dot" aria-hidden="true"></span>
+        <span id="appDisclaimer">Plan aktywacji FPV 2026/2027 • Wymaga przeglądu prawnego przed startem publicznym</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+    <!-- Interactive Controls -->
+    <section class="toolbar-card" aria-label="Filtry i nawigacja roadmapy">
+      <div class="toolbar-top">
+        <div class="view-tabs" role="tablist" aria-label="Widoki">
+          <button type="button" class="view-tab active" role="tab" aria-selected="true" data-view="roadmap">Timeline Roadmapa</button>
+          <button type="button" class="view-tab" role="tab" aria-selected="false" data-view="directory">Lista Milestones</button>
+          <button type="button" class="view-tab" role="tab" aria-selected="false" data-view="datamap">Mapa Danych &amp; Podwykonawcy</button>
+        </div>
+
+        <div class="search-box">
+          <input type="search" id="searchInput" class="search-input" placeholder="Szukaj (np. Stripe, EXIF, Supabase, CMP, AI)..." aria-label="Szukaj kamieni milowych">
+          <button type="button" id="searchClear" class="search-clear" aria-label="Wyczyść wyszukiwanie">&times;</button>
+        </div>
+
+        <span class="filter-status" id="filterStatus"></span>
+      </div>
+
+      <div class="toolbar-filters">
+        <div class="filter-group" role="group" aria-label="Filtruj po warstwie">
+          <span class="filter-label">Warstwa</span>
+          <button type="button" class="filter-chip active" data-filter="scope" data-value="ALL">Wszystkie</button>
+          <button type="button" class="filter-chip" data-filter="scope" data-value="Prawna / RODO"><span class="swatch swatch-rodo"></span>Prawna / RODO</button>
+          <button type="button" class="filter-chip" data-filter="scope" data-value="Techniczna / Dev"><span class="swatch swatch-tech"></span>Techniczna / Dev</button>
+          <button type="button" class="filter-chip" data-filter="scope" data-value="Polityka i Zgody"><span class="swatch swatch-policy"></span>Polityka i Zgody</button>
+        </div>
+
+        <div class="filter-group" role="group" aria-label="Filtruj po priorytecie">
+          <span class="filter-label">Priorytet</span>
+          <button type="button" class="filter-chip active" data-filter="priority" data-value="ALL">Wszystkie</button>
+          <button type="button" class="filter-chip" data-filter="priority" data-value="K"><span class="prio-dot prio-K">K</span>Krytyczny (Bloker)</button>
+          <button type="button" class="filter-chip" data-filter="priority" data-value="W"><span class="prio-dot prio-W">W</span>Ważny</button>
+        </div>
+
+        <div class="filter-group">
+          <label class="filter-label" for="phaseSelect">Faza</label>
+          <select id="phaseSelect" class="filter-select" aria-label="Filtruj po fazie">
+            <option value="ALL">Wszystkie fazy</option>
+          </select>
+        </div>
+
+        <button type="button" id="resetBtn" class="btn-reset">Resetuj filtry</button>
+      </div>
+    </section>
+
+    <!-- Strategic Privacy Priorities -->
+    <section class="priorities-strip" aria-label="Kluczowe zasady Privacy-by-Design">
+      <span class="priorities-strip-title">Priorytety Privacy-by-Design:</span>
+      <ul class="priorities-strip-items" id="prioritiesList"></ul>
+    </section>
+
+    <!-- View 1: Timeline Roadmap -->
+    <section class="tab-section active" id="roadmapSection" aria-label="Interaktywna oś czasu RODO 2027">
+      <div class="roadmap-card">
+        <div class="scroll-hint">
+          <span>Kliknij dowolny <strong>milestone</strong>, <strong>krok z dzisiaj</strong>, <strong>fazę</strong> lub <strong>kwartał</strong>, aby zobaczyć szczegóły (podstawa RODO, retencja, DoD) lub przefiltrować widok.</span>
+          <span style="color: var(--ink-muted);">Przewijaj poziomo na węższych ekranach &rarr;</span>
+        </div>
+
+        <div class="roadmap-scroll">
+          <div class="roadmap-board">
+            <!-- Row 1: Top Execution Banner -->
+            <div class="track-row" style="margin-bottom: 4px;">
+              <div class="track-label"></div>
+              <div class="track-canvas" style="min-height: 24px;" id="execBannerCanvas"></div>
+            </div>
+
+            <!-- Row 2: Lifecycle Stages + Gates -->
+            <div class="track-row" style="margin-bottom: 6px;">
+              <div class="track-label">Etapy dojrzałości</div>
+              <div class="lifecycle-stages-canvas" id="lifecycleCanvas"></div>
+            </div>
+
+            <!-- Row 3: Quarters / PI -->
+            <div class="track-row" style="margin-bottom: 6px;">
+              <div class="track-label">Kwartały (Filtr)</div>
+              <div class="pi-canvas" id="piCanvas"></div>
+            </div>
+
+            <!-- Row 4: Months -->
+            <div class="track-row" style="margin-bottom: 0;">
+              <div class="track-label">Oś czasu</div>
+              <div class="months-grid" id="monthsGrid"></div>
+            </div>
+
+            <!-- Timeline Body -->
+            <div class="timeline-body">
+              <!-- Today / Pre-MVP Track -->
+              <div class="track-row premvp-row">
+                <div class="track-label">Kroki z dzisiaj (Higiena Infra &amp; Decyzje)</div>
+                <div class="premvp-canvas" id="premvpCanvas">
+                  <div class="holiday-layer" id="holidayPremvpLayer"></div>
+                </div>
+              </div>
+
+              <!-- Phases & Milestones -->
+              <div class="track-row" style="margin-bottom: 0;">
+                <div class="track-label" style="align-items: flex-start; padding-top: 26px;">Fazy i Milestones RODO</div>
+                <div class="waves-canvas" id="wavesCanvas">
+                  <div class="holiday-layer" id="holidayWavesLayer"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Team & Focus Track -->
+            <div class="track-row team-track-wrap">
+              <div class="track-label">Właściciel &amp; Fokus</div>
+              <div class="team-canvas" id="teamCanvas"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Legend & Footnote -->
+        <div class="legend-bar">
+          <div class="legend-groups">
+            <div class="legend-group">
+              <span class="legend-title">Warstwa:</span>
+              <button type="button" class="legend-item" data-legend-filter="scope" data-value="Prawna / RODO"><span class="swatch swatch-rodo"></span>Prawna / RODO</button>
+              <button type="button" class="legend-item" data-legend-filter="scope" data-value="Techniczna / Dev"><span class="swatch swatch-tech"></span>Techniczna / Dev</button>
+              <button type="button" class="legend-item" data-legend-filter="scope" data-value="Polityka i Zgody"><span class="swatch swatch-policy"></span>Polityka i Zgody</button>
+            </div>
+            <div class="legend-group">
+              <span class="legend-title">Priorytet:</span>
+              <button type="button" class="legend-item" data-legend-filter="priority" data-value="K"><span class="prio-dot prio-K">K</span>Krytyczny</button>
+              <button type="button" class="legend-item" data-legend-filter="priority" data-value="W"><span class="prio-dot prio-W">W</span>Ważny</button>
+            </div>
+            <div class="legend-group">
+              <span class="dep-tag">DPA</span>
+              <span>Wymagana umowa powierzenia / dokumentacja</span>
+            </div>
+          </div>
+          <div id="footnoteText" style="font-style: italic;">* % skumulowanej gotowości RODO przed publicznym startem SPOTY dla pilotów FPV</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- View 2: Milestones Directory -->
+    <section class="tab-section" id="directorySection" aria-label="Rejestr kamieni milowych">
+      <div class="directory-card">
+        <div class="directory-card-header">
+          <h2 class="directory-card-title">Niezbędne kroki z dzisiaj (Higiena Infrastruktury &amp; Decyzje Pre-MVP)</h2>
+        </div>
+        <div class="premvp-grid" id="premvpDirectoryGrid"></div>
+      </div>
+
+      <div class="directory-card">
+        <div class="directory-card-header">
+          <h2 class="directory-card-title">Wszystkie Milestones w Fazach 0–2 (2026/2027)</h2>
+          <span style="font-size: 0.8rem; color: var(--ink-secondary);">Kliknij nagłówek kolumny, aby sortować &bull; Kliknij wiersz po szczegóły</span>
+        </div>
+        <div class="table-wrap">
+          <table class="dir-table clickable" id="directoryTable">
+            <thead>
+              <tr>
+                <th data-sort="name">Milestone &#x21D5;</th>
+                <th data-sort="phase">Faza &#x21D5;</th>
+                <th data-sort="period">Okres</th>
+                <th data-sort="scope">Warstwa &#x21D5;</th>
+                <th data-sort="priority">Priorytet &#x21D5;</th>
+                <th>Podstawa / Tag</th>
+              </tr>
+            </thead>
+            <tbody id="directoryTbody"></tbody>
+          </table>
+        </div>
+        <div class="empty-state" id="directoryEmpty" style="display: none;">
+          <h3>Brak pasujących kamieni milowych</h3>
+          <p>Zmień kryteria wyszukiwania lub zresetuj filtry.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- View 3: Data Map & Sub-processors -->
+    <section class="tab-section" id="datamapSection" aria-label="Mapa danych RODO i lista podwykonawców">
+      <div class="directory-card">
+        <div class="directory-card-header">
+          <h2 class="directory-card-title">Krok 1: Mapa Danych SPOTY (Podstawa prawna Art. 6 RODO i Czas Retencji)</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="dir-table">
+            <thead>
+              <tr>
+                <th>Kategoria danych</th>
+                <th>Przykłady w SPOTY</th>
+                <th>Podstawa prawna (RODO)</th>
+                <th>Czas przechowywania (Retencja)</th>
+                <th>Ryzyko / Uwaga architektoniczna</th>
+              </tr>
+            </thead>
+            <tbody id="dataMapTbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="directory-card">
+        <div class="directory-card-header">
+          <h2 class="directory-card-title">Krok 2: Lista Podwykonawców (Sub-processors) i Transfery EOG / USA</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="dir-table">
+            <thead>
+              <tr>
+                <th>Podwykonawca</th>
+                <th>Rola w SPOTY</th>
+                <th>Przetwarzane dane</th>
+                <th>Lokalizacja / Transfer</th>
+                <th>Wymagane działanie przed startem</th>
+              </tr>
+            </thead>
+            <tbody id="subprocessorsTbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Detail Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div>
+          <div class="drawer-kicker" id="drawerKicker"></div>
+          <h2 class="drawer-title" id="drawerTitle"></h2>
+        </div>
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="Zamknij szczegóły">&times;</button>
+      </div>
+      <div class="drawer-body" id="drawerBody"></div>
+    </div>
+  </div>
+
+  <script id="app-data" type="application/json">{
+    "roadmap": {
+      "priorities": [
+        "Supabase w regionie EU (Frankfurt) i minimalny scope Google OAuth od dnia 1",
+        "Zero zapisu surowego GPS w Kokpicie + stripping EXIF ze zdjęć spotów",
+        "Maskowanie PII przed wysłaniem do LLM (Zero Data Retention)",
+        "Prior Blocking pikseli Meta/GA4 przez CMP + Google Consent Mode v2",
+        "Schemat PostGIS gotowy pod Art. 17 RODO (odpinanie user_id bez psucia mapy)"
+      ],
+      "months": [
+        {"label": "Gru", "year": 2026, "today": true},
+        {"label": "Sty", "year": 2027},
+        {"label": "Lut", "year": 2027},
+        {"label": "Mar", "year": 2027},
+        {"label": "Kwi", "year": 2027},
+        {"label": "Maj", "year": 2027},
+        {"label": "Cze", "year": 2027},
+        {"label": "Lip", "year": 2027},
+        {"label": "Sie", "year": 2027},
+        {"label": "Wrz", "year": 2027}
+      ],
+      "pis": [
+        {"id": "Dziś (Q4 26)", "months": ["Gru 26"], "startPct": 0.0, "widthPct": 10.0},
+        {"id": "Q1 2027", "months": ["Sty 27", "Lut 27", "Mar 27"], "startPct": 10.0, "widthPct": 30.0},
+        {"id": "Q2 2027", "months": ["Kwi 27", "Maj 27", "Cze 27"], "startPct": 40.0, "widthPct": 30.0},
+        {"id": "Q3 2027", "months": ["Lip 27", "Sie 27", "Wrz 27"], "startPct": 70.0, "widthPct": 30.0}
+      ],
+      "lifecycle": [
+        {"label": "Faza 0: Dzisiaj / Pre-MVP", "startPct": 0.0, "widthPct": 29.8, "gate": "DP1: Infra & DPA", "gatePct": 30.0},
+        {"label": "Faza 1: Fundament MVP (Beta FPV)", "startPct": 30.2, "widthPct": 29.6, "gate": "DP2: Polityka v1 & EXIF", "gatePct": 60.0},
+        {"label": "Faza 2: Aktywacja Portalu & Pro", "startPct": 60.2, "widthPct": 39.8, "gate": null, "gatePct": null}
+      ],
+      "holidays": [
+        {"label": "Audyt Beta", "period": "Maj 2027", "startPct": 50.0, "widthPct": 10.0},
+        {"label": "Audyt Go-Live / CMP", "period": "Wrz 2027", "startPct": 90.0, "widthPct": 10.0}
+      ],
+      "premvp": [
+        {"name": "Supabase EU (Frankfurt) + DPA", "scope": "Techniczna / Dev", "period": "Gru 2026 – Lut 2027", "startPct": 0.3, "widthPct": 29.2, "basis": "Art. 28 RODO (Powierzenie)", "retention": "Aktywne konto + 30 dni backup", "owner": "Architekt / Dev", "desc": "Utworzenie projektu produkcyjnego Supabase wyłącznie w regionie EU (Frankfurt) oraz akceptacja Data Processing Addendum (DPA) w panelu."},
+        {"name": "Google OAuth (min. scope) & E-mail", "scope": "Techniczna / Dev", "period": "Gru 2026 – Sty 2027", "startPct": 0.3, "widthPct": 19.4, "basis": "Art. 6 ust. 1 lit. b RODO", "retention": "Do usunięcia konta", "owner": "Backend Dev", "desc": "Ograniczenie uprawnień Google OAuth wyłącznie do email i profile. Konfiguracja dostawcy e-mail (Resend/Postmark/Brevo) z wyłączonym open/click trackingiem."},
+        {"name": "API AI: Zero Data Retention", "scope": "Prawna / RODO", "period": "Sty – Mar 2027", "startPct": 10.3, "widthPct": 29.3, "basis": "Art. 6 ust. 1 lit. b i f RODO", "retention": "Logi debugowe max. 90 dni", "owner": "PM / Architekt AI", "desc": "Wybór płatnego planu API (OpenAI/Anthropic/Vertex AI) z gwarancją braku trenowania modeli na promptach i zdjęciach użytkowników."},
+        {"name": "Architektura CMP + Consent Mode v2", "scope": "Polityka i Zgody", "period": "Lut – Kwi 2027", "startPct": 20.3, "widthPct": 29.3, "basis": "Art. 6 ust. 1 lit. a RODO", "retention": "12–24 mies. (po zgodzie)", "owner": "Frontend / PM", "desc": "Wybór lekkiego banera zgodnego z Google Consent Mode v2 (flagi ad_storage, analytics_storage domyślnie denied) oraz opcjonalnie cookieless analytics (Plausible/Umami)."}
+      ],
+      "phases": [
+        {
+          "id": "Faza 0",
+          "title": "Faza 0: Dzisiaj / Pre-MVP",
+          "startPct": 0.5,
+          "widthPct": 28.8,
+          "period": "Gru 2026 – Lut 2027",
+          "goLive": "Koniec Lut 2027",
+          "pi": "Dziś (Q4 26) / Q1 2027",
+          "usersPct": 35,
+          "stage": "Przygotowanie & Audyt",
+          "gate": "DP1: Infra & DPA",
+          "team": "Founder / Architekt",
+          "focus": "Higiena infrastruktury EU, podpisanie DPA, projekt schematu PostGIS pod Art. 17 RODO i minimalny scope OAuth."
+        },
+        {
+          "id": "Faza 1",
+          "title": "Faza 1: Fundament MVP (Beta FPV)",
+          "startPct": 30.6,
+          "widthPct": 28.8,
+          "period": "Mar – Maj 2027",
+          "goLive": "Beta FPV (Maj 2027)",
+          "pi": "Q1 2027 / Q2 2027",
+          "usersPct": 70,
+          "stage": "Fundament MVP (Beta FPV)",
+          "gate": "DP2: Polityka v1 & EXIF",
+          "team": "Dev Team + PM / Prawnik",
+          "focus": "Publikacja Polityki Prywatności v1, stripping EXIF, ephemeral GPS w Kokpicie, maskowanie PII w AI i ostrzeżenia UGC."
+        },
+        {
+          "id": "Faza 2",
+          "title": "Faza 2: Aktywacja Portalu & Pro",
+          "startPct": 60.7,
+          "widthPct": 38.8,
+          "period": "Cze – Wrz 2027",
+          "goLive": "Start Publiczny (Wrz 2027)",
+          "pi": "Q2 2027 / Q3 2027",
+          "usersPct": 100,
+          "stage": "Aktywacja Portalu & Pro",
+          "gate": null,
+          "team": "Fullstack + Marketing + Prawnik",
+          "focus": "CMP + Consent Mode v2 (0 zapytań przed zgodą), Stripe (retencja 5 lat), przycisk Usuń konto i Polityka v2."
+        }
+      ],
+      "milestones": [
+        {"name": "Forma prawna Administratora i kontakt privacy@", "phase": "Faza 0", "scope": "Prawna / RODO", "priority": "K", "dep": "DPA", "basis": "Art. 13 ust. 1 lit. a RODO", "retention": "Stały element dokumentacji", "subprocessor": "Własny / Dostawca E-mail", "dod": "Określony podmiot (JDG / Sp. z o.o.) i aktywna skrzynka privacy@ do obsługi wniosków pilotów."},
+        {"name": "Projekt schematu PostGIS pod Art. 17 RODO", "phase": "Faza 0", "scope": "Techniczna / Dev", "priority": "K", "dep": "Art. 17", "basis": "Art. 6 ust. 1 lit. f + Art. 17 RODO", "retention": "Anonimowe spoty bezterminowo", "subprocessor": "Supabase (EU Frankfurt)", "dod": "Relacja spotów pozwala na odpięcie user_id (ustawienie na NULL / Anonimowy pilot) bez kaskadowego usuwania mapy."},
+        {"name": "Weryfikacja DPA: Supabase, Google, E-mail", "phase": "Faza 0", "scope": "Prawna / RODO", "priority": "K", "dep": "DPA", "basis": "Art. 28 & Art. 46 RODO (DPF/SCC)", "retention": "Okres współpracy", "subprocessor": "Supabase, Google, Resend/Brevo", "dod": "Zaakceptowane DPA w panelach wszystkich dostawców z okresu Pre-MVP."},
+        {"name": "Minimalny scope Google OAuth + brak trackingu e-mail", "phase": "Faza 0", "scope": "Techniczna / Dev", "priority": "K", "dep": null, "basis": "Art. 5 ust. 1 lit. c (Minimalizacja)", "retention": "Do usunięcia konta", "subprocessor": "Google OAuth + Dostawca E-mail", "dod": "Logowanie Google pobiera wyłącznie email i profile; maile transakcyjne i alerty pogodowe bez open/click trackingu."},
+        {"name": "Polityka map i proxy geokodowania", "phase": "Faza 0", "scope": "Techniczna / Dev", "priority": "W", "dep": null, "basis": "Art. 6 ust. 1 lit. b RODO", "retention": "Brak trwałego zapisu zapytań", "subprocessor": "Google Maps / Mapbox", "dod": "Decyzja o backendowym proxy dla API geokodowania/trasowania, aby nie przekazywać IP pilota przy każdym zapytaniu."},
+
+        {"name": "Publikacja Polityki Prywatności v1 (MVP)", "phase": "Faza 1", "scope": "Polityka i Zgody", "priority": "K", "dep": "DPA", "basis": "Art. 13 RODO", "retention": "Wersjonowanie dokumentu", "subprocessor": "Wszyscy z Fazy 0–1", "dod": "Opublikowany dokument z tabelą danych, podstawami prawnymi, retencją, listą podwykonawców i prawami z art. 15–22."},
+        {"name": "Automatyczny stripping metadanych EXIF", "phase": "Faza 1", "scope": "Techniczna / Dev", "priority": "K", "dep": "EXIF", "basis": "Art. 5 ust. 1 lit. c (Minimalizacja)", "retention": "Usuwane w locie przy uploadzie", "subprocessor": "Supabase Storage", "dod": "Każde zdjęcie spotu wrzucone do Storage jest pozbawione GPS domu pilota i numeru seryjnego sprzętu."},
+        {"name": "Ephemeral GPS w Kokpicie (brak historii tras)", "phase": "Faza 1", "scope": "Techniczna / Dev", "priority": "K", "dep": null, "basis": "Art. 6 ust. 1 lit. b / a RODO", "retention": "Ephemeral (w locie)", "subprocessor": "Brak zapisu w DB", "dod": "Współrzędne z Kokpitu 'w pobliżu' i trasy w 'Wyjazd' nie są logowane w bazie, chyba że pilot sam zapisze trasę."},
+        {"name": "Maskowanie PII w promptach AI ('Do analizy')", "phase": "Faza 1", "scope": "Techniczna / Dev", "priority": "K", "dep": "AI", "basis": "Art. 6 ust. 1 lit. b i f RODO", "retention": "Logi agenta max. 90 dni", "subprocessor": "Dostawca LLM / Vision", "dod": "Agent AI otrzymuje wyłącznie współrzędne i opis miejsca bez user_id, imienia czy e-maila."},
+        {"name": "Ostrzeżenie UI w UGC (ochrona danych osób 3.)", "phase": "Faza 1", "scope": "Polityka i Zgody", "priority": "W", "dep": null, "basis": "Art. 6 ust. 1 lit. f RODO", "retention": "Stały element formularza", "subprocessor": "Frontend SPOTY", "dod": "Komunikat przy dodawaniu spotu: 'Nie podawaj danych osobowych właścicieli działek w notatkach publicznych'."},
+
+        {"name": "Wdrożenie CMP + Google Consent Mode v2", "phase": "Faza 2", "scope": "Polityka i Zgody", "priority": "K", "dep": "CMP v2", "basis": "Art. 6 ust. 1 lit. a RODO", "retention": "Log zgody: 12–24 mies.", "subprocessor": "CMP + Google / Meta", "dod": "Flagi ad_storage, analytics_storage, ad_user_data, ad_personalization domyślnie 'denied'; symetria przycisków na 1. warstwie."},
+        {"name": "Prior Blocking pikseli Meta / Google Ads / GA4", "phase": "Faza 2", "scope": "Techniczna / Dev", "priority": "K", "dep": "CMP v2", "basis": "Art. 6 ust. 1 lit. a RODO", "retention": "0 zapytań przed zgodą", "subprocessor": "Meta Pixel, Google Ads, GA4", "dod": "Audyt sieciowy w przeglądarce potwierdza 0 żądań sieciowych do pikseli zanim pilot kliknie 'Akceptuj'."},
+        {"name": "Integracja Stripe i retencja podatkowa 5 lat", "phase": "Faza 2", "scope": "Techniczna / Dev", "priority": "K", "dep": "DPA", "basis": "Art. 6 ust. 1 lit. b i c RODO", "retention": "5 lat od końca roku podatkowego", "subprocessor": "Stripe Payments Europe / USA", "dod": "Płatności subskrypcji Pro wyłącznie po stronie Stripe (PCI-DSS); skonfigurowana retencja faktur."},
+        {"name": "Przycisk 'Usuń konto' + anonimizacja UGC", "phase": "Faza 2", "scope": "Techniczna / Dev", "priority": "K", "dep": "Art. 17", "basis": "Art. 17 RODO", "retention": "30 dni w backupach (soft-delete)", "subprocessor": "Supabase + Stripe", "dod": "Endpoint usuwa rekord z auth.users, odpina user_id od publicznych spotów i archiwizuje/usuwa dane w Stripe."},
+        {"name": "Aktualizacja Polityki o Stripe, Piksele i UGC", "phase": "Faza 2", "scope": "Polityka i Zgody", "priority": "K", "dep": "DPA", "basis": "Art. 13 RODO", "retention": "Wersja v2 dokumentu", "subprocessor": "Stripe, Meta, Google, Mapy", "dod": "Dodana klauzula licencji UGC w regulaminie, linki do polityk dostawców map oraz stały link 'Zarządzaj zgodami' w stopce."}
+      ],
+      "teamPhases": [
+        {"team": "Faza 0: Founder / Architekt", "focus": "Supabase EU, minimalny scope OAuth, DPA i schemat PostGIS pod Art. 17.", "startPct": 0.0, "widthPct": 30.0},
+        {"team": "Faza 1: Dev Team + Prawnik", "focus": "Polityka v1, stripping EXIF, ephemeral GPS, maskowanie PII w AI.", "startPct": 30.0, "widthPct": 30.0},
+        {"team": "Faza 2: Fullstack + Marketing", "focus": "CMP + Consent Mode v2 (Prior Blocking), Stripe 5 lat, przycisk Usuń konto.", "startPct": 60.0, "widthPct": 40.0}
+      ],
+      "dataMap": [
+        {"category": "Dane konta i autoryzacja", "examples": "E-mail, ID użytkownika, hash hasła, Google OAuth (imię, awatar)", "basis": "Art. 6 ust. 1 lit. b (wykonanie umowy / usługi)", "retention": "Do usunięcia konta + 30 dni w backupach (soft-delete)", "note": "Przy Google OAuth pobieraj minimalny scope: email, profile."},
+        {"category": "Wkład społeczności (UGC)", "examples": "Dodane spoty, linki Google Maps, współrzędne GPS, notatki, oceny, zdjęcia", "basis": "Art. 6 ust. 1 lit. b (publikacja) oraz lit. f (ciągłość bazy po anonimizacji)", "retention": "Bezterminowo w formie zanonimizowanej (odpinamy user_id)", "note": "Krytyczne: czyść metadane EXIF ze zdjęć (GPS domu pilota, SN sprzętu)."},
+        {"category": "Lokalizacja bieżąca i trasy", "examples": "Współrzędne GPS (Kokpit 'w pobliżu'), trasa A→B w 'Wyjazd', paczki offline", "basis": "Art. 6 ust. 1 lit. b (funkcja plannera) lub lit. a (zgoda OS na GPS)", "retention": "Ephemeral (w locie) – brak historii tras, chyba że user zapisze Ulubioną", "note": "Historia tras pilota ujawnia miejsce zamieszkania i nawyki. Minimalizuj!"},
+        {"category": "Dane płatnicze i fakturowe", "examples": "Status subskrypcji Pro, ID klienta Stripe, historia transakcji, faktura", "basis": "Art. 6 ust. 1 lit. b (umowa) oraz lit. c (obowiązek podatkowy)", "retention": "5 lat od końca roku podatkowego", "note": "Dane kart obsługuje wyłącznie Stripe – SPOTY nie dotyka numerów kart (PCI-DSS)."},
+        {"category": "Przetwarzanie przez Agentów AI", "examples": "Linki/współrzędne z 'Do analizy', notatki, prompty oceny spotu", "basis": "Art. 6 ust. 1 lit. b (realizacja analizy) oraz lit. f (bezpieczeństwo)", "retention": "Logi przebiegów (agent passes): 90 dni, potem agregacja statystyczna", "note": "Nie wysyłaj user_id ani PII do LLM-a – wyłącznie współrzędne i opis miejsca."},
+        {"category": "Bezpieczeństwo i logi", "examples": "Adres IP, logi błędów, rate-limiting, logi moderacji", "basis": "Art. 6 ust. 1 lit. f (ochrona przed atakami, spamem i nadużyciami)", "retention": "30–90 dni (logi tech), do przedawnienia roszczeń (moderacja/bany)", "note": "Zadbaj o automatyczną rotację logów w Supabase/hostingu."},
+        {"category": "Analityka i Piksele reklamowe", "examples": "Zdarzenia produktowe, cookies, konwersje Meta / Google Ads", "basis": "Art. 6 ust. 1 lit. a (wyraźna zgoda przed załadowaniem skryptu)", "retention": "Do wycofania zgody lub max. 12–24 miesiące", "note": "Zero ładowania skryptów przed kliknięciem 'Akceptuj' (Consent Mode v2)."}
+      ],
+      "subprocessors": [
+        {"name": "Supabase", "role": "Baza danych (PostgreSQL + PostGIS), Auth, Storage", "data": "Dane konta, tokeny sesji, zdjęcia, logi API", "transfer": "Region EU (Frankfurt)", "action": "Wybierz region EU przy zakładaniu projektu i podpisz DPA w panelu."},
+        {"name": "Google (OAuth)", "role": "Logowanie 'Zaloguj przez Google'", "data": "E-mail, imię/pseudonim, awatar, Google ID", "transfer": "Irlandia (Google Ireland Ltd.) / USA (DPF)", "action": "Ogranicz uprawnienia OAuth tylko do podstawowego profilu."},
+        {"name": "Google Maps / Mapbox", "role": "Renderowanie map, geokodowanie, trasy", "data": "Adres IP, zapytania o współrzędne/trasy, cookies techniczne", "transfer": "USA / UE (DPF / SCC)", "action": "Linkuj politykę dostawcy w Polityce Prywatności; rozważ proxy dla geokodowania."},
+        {"name": "Stripe", "role": "Płatności za subskrypcję Pro (FPV)", "data": "Imię, e-mail, dane karty (po stronie Stripe), adres, IP", "transfer": "Irlandia (Stripe Payments Europe) / USA (DPF)", "action": "Zweryfikuj ustawienia retencji i RODO w Stripe Dashboard."},
+        {"name": "Dostawca E-mail (Resend/Postmark/Brevo)", "role": "Maile transakcyjne i alerty pogodowe", "data": "Adres e-mail, treść powiadomienia, logi dostarczenia", "transfer": "UE lub USA (DPF / SCC)", "action": "Wyłącz open/click tracking w mailach transakcyjnych lub opisz w polityce."},
+        {"name": "Dostawca AI (OpenAI / Anthropic / Vertex AI)", "role": "Agent w 'Do analizy' (ortofotomapy, opisy)", "data": "Treść notatki, współrzędne, obrazy", "transfer": "USA lub UE (Zero Data Retention)", "action": "Używaj wyłącznie płatnego API z Zero Data Retention / No Training."}
+      ]
+    }
+  }</script>
+
+  <script>
+    (function () {
+      const raw = JSON.parse(document.getElementById('app-data').textContent);
+      const data = raw.roadmap;
+
+      const state = {
+        view: 'roadmap',
+        search: '',
+        scope: 'ALL',
+        priority: 'ALL',
+        phase: 'ALL',
+        pi: 'ALL',
+        sortKey: 'phase',
+        sortDir: 'asc'
+      };
+
+      const phaseMap = {};
+      data.phases.forEach(p => { phaseMap[p.id] = p; });
+
+      const prioLabels = { K: 'Krytyczny', W: 'Ważny', O: 'Trade-off / Później' };
+      const prioOrder = { K: 3, W: 2, O: 1 };
+
+      function scopeClass(scope) {
+        if (scope === 'Prawna / RODO') return 'scope-rodo';
+        if (scope === 'Techniczna / Dev') return 'scope-tech';
+        return 'scope-policy';
+      }
+
+      function esc(str) {
+        return String(str == null ? '' : str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function matchesMilestone(m) {
+        const q = state.search.trim().toLowerCase();
+        if (q) {
+          const hay = `${m.name} ${m.phase} ${m.scope} ${m.basis || ''} ${m.subprocessor || ''} ${m.dod || ''} ${m.dep || ''}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        if (state.scope !== 'ALL' && m.scope !== state.scope) return false;
+        if (state.priority !== 'ALL' && m.priority !== state.priority) return false;
+        if (state.phase !== 'ALL' && m.phase !== state.phase) return false;
+        if (state.pi !== 'ALL') {
+          const ph = phaseMap[m.phase];
+          if (!ph || !ph.pi.includes(state.pi)) return false;
+        }
+        return true;
+      }
+
+      function matchesPremvp(p) {
+        const q = state.search.trim().toLowerCase();
+        if (q) {
+          const hay = `${p.name} ${p.scope} ${p.basis} ${p.desc} ${p.owner}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        if (state.scope !== 'ALL' && p.scope !== state.scope) return false;
+        if (state.priority !== 'ALL') return false;
+        if (state.phase !== 'ALL' && state.phase !== 'Faza 0') return false;
+        return true;
+      }
+
+      function hasActiveFilters() {
+        return state.search.trim() !== '' || state.scope !== 'ALL' || state.priority !== 'ALL' || state.phase !== 'ALL' || state.pi !== 'ALL';
+      }
+
+      function initStaticChrome() {
+        document.getElementById('prioritiesList').innerHTML = data.priorities.map(p => `<li>${esc(p)}</li>`).join('');
+
+        const sel = document.getElementById('phaseSelect');
+        data.phases.forEach(p => {
+          const opt = document.createElement('option');
+          opt.value = p.id;
+          opt.textContent = `${p.title} (${p.period})`;
+          sel.appendChild(opt);
+        });
+
+        document.getElementById('execBannerCanvas').innerHTML = `
+          <div class="lifecycle-banner" style="left:0%; width:100%;">Aktywacja Portalu SPOTY FPV — Privacy-by-Design &amp; RODO (Gru 2026 &ndash; Wrz 2027)</div>
+        `;
+
+        const lcCanvas = document.getElementById('lifecycleCanvas');
+        lcCanvas.innerHTML = data.lifecycle.map((st, idx) => `
+          <div class="stage-bar ${idx >= 2 ? 'global' : ''}" style="left:${st.startPct}%; width:${st.widthPct}%;">${esc(st.label)}</div>
+          ${st.gate ? `
+            <div class="dp-gate" style="left:${st.gatePct}%;">
+              <div class="dp-diamond" title="${esc(st.gate)}"></div>
+              <span class="dp-label">${esc(st.gate)}</span>
+            </div>
+          ` : ''}
+        `).join('');
+
+        document.getElementById('monthsGrid').innerHTML = data.months.map(m => `
+          <div class="month-cell ${m.today ? 'today-col' : ''}">
+            <span>${esc(m.label)}</span>
+            <span class="yr">${m.year}</span>
+          </div>
+        `).join('');
+
+        document.getElementById('holidayPremvpLayer').innerHTML = data.holidays.map(h => `
+          <div class="holiday-band" style="left:${h.startPct}%; width:${h.widthPct}%;"></div>
+        `).join('');
+
+        document.getElementById('holidayWavesLayer').innerHTML = data.holidays.map(h => `
+          <div class="holiday-band" style="left:${h.startPct}%; width:${h.widthPct}%;" title="${esc(h.label)} (${esc(h.period)})">
+            <span class="holiday-tag">${esc(h.label)}</span>
+          </div>
+        `).join('');
+
+        document.getElementById('teamCanvas').innerHTML = data.teamPhases.map(tp => `
+          <div class="team-phase" style="left:${tp.startPct}%; width:${tp.widthPct}%;">
+            <div class="team-banner">${esc(tp.team)}</div>
+            <div class="team-focus">${esc(tp.focus)}</div>
+          </div>
+        `).join('');
+
+        // Data Map & Subprocessors tables
+        document.getElementById('dataMapTbody').innerHTML = data.dataMap.map(row => `
+          <tr>
+            <td><strong>${esc(row.category)}</strong></td>
+            <td style="color:var(--ink-secondary);">${esc(row.examples)}</td>
+            <td><strong>${esc(row.basis)}</strong></td>
+            <td>${esc(row.retention)}</td>
+            <td style="color:var(--ink-secondary); font-size:0.82rem;">${esc(row.note)}</td>
+          </tr>
+        `).join('');
+
+        document.getElementById('subprocessorsTbody').innerHTML = data.subprocessors.map(sub => `
+          <tr>
+            <td><strong>${esc(sub.name)}</strong></td>
+            <td>${esc(sub.role)}</td>
+            <td style="color:var(--ink-secondary);">${esc(sub.data)}</td>
+            <td><strong>${esc(sub.transfer)}</strong></td>
+            <td style="color:var(--ink-secondary); font-size:0.82rem;">${esc(sub.action)}</td>
+          </tr>
+        `).join('');
+      }
+
+      function renderPIs() {
+        const piCanvas = document.getElementById('piCanvas');
+        piCanvas.innerHTML = data.pis.map(p => `
+          <button type="button" class="pi-btn ${state.pi === p.id ? 'active' : ''}"
+            data-pi="${esc(p.id)}"
+            style="left:${p.startPct}%; width:${p.widthPct}%;"
+            title="Kliknij, aby przefiltrować po ${esc(p.id)} (${esc(p.months.join(', '))})">
+            ${esc(p.id)}
+          </button>
+        `).join('');
+
+        piCanvas.querySelectorAll('.pi-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const val = btn.dataset.pi;
+            state.pi = (state.pi === val) ? 'ALL' : val;
+            renderAll();
+          });
+        });
+      }
+
+      function renderPremvp() {
+        const canvas = document.getElementById('premvpCanvas');
+        canvas.querySelectorAll('.premvp-bar').forEach(el => el.remove());
+
+        const filteredMode = hasActiveFilters();
+        const positions = [2, 32, 2, 32];
+
+        data.premvp.forEach((p, idx) => {
+          const isMatch = matchesPremvp(p);
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `premvp-bar ${scopeClass(p.scope)} ${filteredMode && !isMatch ? 'dimmed' : ''}`;
+          btn.style.left = p.startPct + '%';
+          btn.style.width = p.widthPct + '%';
+          btn.style.top = positions[idx % positions.length] + 'px';
+          btn.innerHTML = `<span>${esc(p.name)}</span>`;
+          btn.title = `${p.name} (${p.scope}) • ${p.period}`;
+          btn.addEventListener('click', () => openPremvpDrawer(p));
+          canvas.appendChild(btn);
+        });
+      }
+
+      function renderWaves() {
+        const canvas = document.getElementById('wavesCanvas');
+        canvas.querySelectorAll('.wave-col').forEach(el => el.remove());
+
+        const filteredMode = hasActiveFilters();
+
+        data.phases.forEach(w => {
+          const wMilestones = data.milestones.filter(m => m.phase === w.id);
+          const col = document.createElement('div');
+          col.className = 'wave-col';
+          col.style.left = w.startPct + '%';
+          col.style.width = w.widthPct + '%';
+
+          const isWaveHighlighted = state.phase === w.id || (state.pi !== 'ALL' && w.pi.includes(state.pi));
+
+          const goLiveHtml = `<div class="golive-row"><span class="golive-dot"></span><span class="golive-text">Cel: ${esc(w.goLive)}</span></div>`;
+
+          const usersHtml = `
+            <div class="wave-users-footer">
+              <div class="users-pct-text">Gotowość RODO: ${w.usersPct}%*</div>
+              <div class="users-bar-track"><div class="users-bar-fill" style="width:${w.usersPct}%;"></div></div>
+            </div>
+          `;
+
+          col.innerHTML = `
+            ${goLiveHtml}
+            <div class="wave-box ${isWaveHighlighted ? 'highlighted' : ''}">
+              <button type="button" class="wave-header-btn" title="Zobacz szczegóły ${esc(w.title)}">
+                <span class="wave-name">${esc(w.title)}</span>
+                <span class="wave-period-mini">${esc(w.period)}</span>
+              </button>
+              <div class="wave-milestones-list"></div>
+              ${usersHtml}
+            </div>
+          `;
+
+          col.querySelector('.wave-header-btn').addEventListener('click', () => openPhaseDrawer(w));
+
+          const listEl = col.querySelector('.wave-milestones-list');
+          wMilestones.forEach(m => {
+            const isMatch = matchesMilestone(m);
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = `milestone-bar ${scopeClass(m.scope)} ${filteredMode && !isMatch ? 'dimmed' : ''} ${filteredMode && isMatch ? 'match-highlight' : ''}`;
+            const depBadge = m.dep ? `<span class="dep-tag">${esc(m.dep)}</span>` : '';
+            btn.innerHTML = `
+              <span class="prio-dot prio-${esc(m.priority)}">${esc(m.priority)}</span>
+              <span class="milestone-name-text">${esc(m.name)}</span>
+              ${depBadge}
+            `;
+            btn.title = `${m.name} • ${m.phase} • ${m.scope} • Priorytet: ${prioLabels[m.priority]}`;
+            btn.addEventListener('click', () => openMilestoneDrawer(m));
+            listEl.appendChild(btn);
+          });
+
+          canvas.appendChild(col);
+        });
+      }
+
+      function renderDirectory() {
+        const pGrid = document.getElementById('premvpDirectoryGrid');
+        pGrid.innerHTML = data.premvp.map(p => `
+          <div class="premvp-card" tabindex="0" role="button">
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:6px;">
+              <strong style="font-size:0.92rem; color:var(--charcoal);">${esc(p.name)}</strong>
+              <span class="scope-pill ${scopeClass(p.scope)}">${esc(p.scope)}</span>
+            </div>
+            <div style="font-size:0.8rem; color:var(--ink-secondary);">Okres: <strong>${esc(p.period)}</strong> &bull; ${esc(p.owner)}</div>
+          </div>
+        `).join('');
+
+        pGrid.querySelectorAll('.premvp-card').forEach((card, idx) => {
+          const open = () => openPremvpDrawer(data.premvp[idx]);
+          card.addEventListener('click', open);
+          card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+        });
+
+        const filtered = data.milestones.filter(matchesMilestone).sort((a, b) => {
+          let cmp = 0;
+          if (state.sortKey === 'name') cmp = a.name.localeCompare(b.name);
+          else if (state.sortKey === 'phase') cmp = a.phase.localeCompare(b.phase) || a.name.localeCompare(b.name);
+          else if (state.sortKey === 'scope') cmp = a.scope.localeCompare(b.scope) || a.name.localeCompare(b.name);
+          else if (state.sortKey === 'priority') cmp = (prioOrder[a.priority] - prioOrder[b.priority]) || a.name.localeCompare(b.name);
+          return state.sortDir === 'asc' ? cmp : -cmp;
+        });
+
+        const tbody = document.getElementById('directoryTbody');
+        const emptyEl = document.getElementById('directoryEmpty');
+        const tableEl = document.getElementById('directoryTable');
+
+        if (filtered.length === 0) {
+          tbody.innerHTML = '';
+          tableEl.style.display = 'none';
+          emptyEl.style.display = 'block';
+          return;
+        }
+
+        tableEl.style.display = 'table';
+        emptyEl.style.display = 'none';
+
+        tbody.innerHTML = filtered.map(m => {
+          const ph = phaseMap[m.phase];
+          const depBadge = m.dep ? `<span class="dep-tag">${esc(m.dep)}</span>` : '';
+          return `
+            <tr>
+              <td><strong>${esc(m.name)}</strong></td>
+              <td>${esc(ph ? ph.title : m.phase)}</td>
+              <td>${esc(ph ? ph.period : '')}</td>
+              <td><span class="scope-pill ${scopeClass(m.scope)}">${esc(m.scope)}</span></td>
+              <td><span class="prio-dot prio-${esc(m.priority)}" style="margin-right:6px;">${esc(m.priority)}</span>${esc(prioLabels[m.priority])}</td>
+              <td>${depBadge} <span style="font-size:0.78rem; color:var(--ink-secondary);">${esc(m.basis)}</span></td>
+            </tr>
+          `;
+        }).join('');
+
+        tbody.querySelectorAll('tr').forEach((tr, idx) => {
+          tr.addEventListener('click', () => openMilestoneDrawer(filtered[idx]));
+        });
+      }
+
+      function syncControls() {
+        document.querySelectorAll('.filter-chip[data-filter="scope"]').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.value === state.scope);
+        });
+        document.querySelectorAll('.filter-chip[data-filter="priority"]').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.value === state.priority);
+        });
+        document.getElementById('phaseSelect').value = state.phase;
+        document.getElementById('searchClear').classList.toggle('visible', state.search.length > 0);
+        document.getElementById('resetBtn').classList.toggle('visible', hasActiveFilters());
+
+        const matchCount = data.milestones.filter(matchesMilestone).length;
+        const statusEl = document.getElementById('filterStatus');
+        statusEl.textContent = hasActiveFilters()
+          ? `Widoczne: ${matchCount} z ${data.milestones.length} milestones`
+          : `${data.milestones.length} milestones w 3 fazach • ${data.premvp.length} kroki na dziś`;
+      }
+
+      function renderAll() {
+        syncControls();
+        renderPIs();
+        renderPremvp();
+        renderWaves();
+        renderDirectory();
+      }
+
+      /* Drawer Helpers */
+      const backdrop = document.getElementById('drawerBackdrop');
+      const drawerKicker = document.getElementById('drawerKicker');
+      const drawerTitle = document.getElementById('drawerTitle');
+      const drawerBody = document.getElementById('drawerBody');
+
+      function openDrawer(kicker, title, bodyHtml) {
+        drawerKicker.textContent = kicker;
+        drawerTitle.textContent = title;
+        drawerBody.innerHTML = bodyHtml;
+        backdrop.classList.add('open');
+        document.getElementById('drawerClose').focus();
+      }
+
+      function closeDrawer() {
+        backdrop.classList.remove('open');
+      }
+
+      function openMilestoneDrawer(m) {
+        const ph = phaseMap[m.phase];
+        const bodyHtml = `
+          <div class="detail-grid">
+            <div class="detail-box">
+              <div class="detail-label">Faza projektu</div>
+              <div class="detail-value">${esc(ph ? ph.title : m.phase)}</div>
+            </div>
+            <div class="detail-box">
+              <div class="detail-label">Warstwa</div>
+              <div class="detail-value"><span class="scope-pill ${scopeClass(m.scope)}">${esc(m.scope)}</span></div>
+            </div>
+            <div class="detail-box">
+              <div class="detail-label">Priorytet</div>
+              <div class="detail-value"><span class="prio-dot prio-${esc(m.priority)}" style="margin-right:6px;">${esc(m.priority)}</span>${esc(prioLabels[m.priority])}</div>
+            </div>
+            <div class="detail-box">
+              <div class="detail-label">Okno czasowe</div>
+              <div class="detail-value">${esc(ph ? ph.period : '')}</div>
+            </div>
+            <div class="detail-box full">
+              <div class="detail-label">Podstawa prawna (RODO)</div>
+              <div class="detail-value">${esc(m.basis)}</div>
+            </div>
+            <div class="detail-box">
+              <div class="detail-label">Czas retencji</div>
+              <div class="detail-value">${esc(m.retention)}</div>
+            </div>
+            <div class="detail-box">
+              <div class="detail-label">Podwykonawca / Moduł</div>
+              <div class="detail-value">${esc(m.subprocessor)}</div>
+            </div>
+            <div class="detail-box full" style="border-left: 3px solid var(--brand-orange);">
+              <div class="detail-label">Kryterium ukończenia (Definition of Done)</div>
+              <div class="detail-value" style="font-weight:500; color:var(--ink-secondary);">${esc(m.dod)}</div>
+            </div>
+          </div>
+        `;
+        openDrawer('Milestone RODO & Prywatność', m.name, bodyHtml);
+      }
+
+      function openPremvpDrawer(p) {
+        const bodyHtml = `
+          <div class="detail-grid">
+            <div class="detail-box">
+              <div class="detail-label">Warstwa</div>
+              <div class="detail-value"><span class="scope-pill ${scopeClass(p.scope)}">${esc(p.scope)}</span></div>
+            </div>
+            <div class="detail-box">
+              <div class="detail-label">Okno realizacji</div>
+              <div class="detail-value">${esc(p.period)}</div>
+            </div>
+            <div class="detail-box">
+              <div class="detail-label">Właściciel</div>
+              <div class="detail-value">${esc(p.owner)}</div>
+            </div>
+            <div class="detail-box">
+              <div class="detail-label">Retencja</div>
+              <div class="detail-value">${esc(p.retention)}</div>
+            </div>
+            <div class="detail-box full">
+              <div class="detail-label">Podstawa prawna</div>
+              <div class="detail-value">${esc(p.basis)}</div>
+            </div>
+            <div class="detail-box full" style="border-left: 3px solid var(--brand-amber);">
+              <div class="detail-label">Zakres prac z dzisiaj</div>
+              <div class="detail-value" style="font-weight:500; color:var(--ink-secondary);">${esc(p.desc)}</div>
+            </div>
+          </div>
+        `;
+        openDrawer('Krok z dzisiaj (Pre-MVP)', p.name, bodyHtml);
+      }
+
+      function openPhaseDrawer(w) {
+        const wMilestones = data.milestones.filter(m => m.phase === w.id);
+        const bodyHtml = `
+          <div class="detail-grid">
+            <div class="detail-box">
+              <div class="detail-label">Okres</div>
+              <div class="detail-value">${esc(w.period)}</div>
+            </div>
+            <div class="detail-box">
+              <div class="detail-label">Cel (Go-live)</div>
+              <div class="detail-value" style="color:var(--brand-crimson);">${esc(w.goLive)}</div>
+            </div>
+            <div class="detail-box">
+              <div class="detail-label">Kwartał</div>
+              <div class="detail-value">${esc(w.pi)}</div>
+            </div>
+            <div class="detail-box">
+              <div class="detail-label">Gotowość RODO*</div>
+              <div class="detail-value">${w.usersPct}%</div>
+            </div>
+            <div class="detail-box full">
+              <div class="detail-label">Właściciel i Fokus fazy</div>
+              <div class="detail-value">${esc(w.team)}</div>
+              <div style="font-size:0.82rem; color:var(--ink-secondary); margin-top:4px;">${esc(w.focus)}</div>
+            </div>
+          </div>
+          <div>
+            <div class="detail-label" style="margin-bottom:8px;">Milestones w tej fazie (${wMilestones.length})</div>
+            <div class="drawer-list" id="drawerMilestoneList"></div>
+          </div>
+        `;
+        openDrawer('Szczegóły Fazy', w.title, bodyHtml);
+
+        const list = document.getElementById('drawerMilestoneList');
+        wMilestones.forEach(m => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `milestone-bar ${scopeClass(m.scope)}`;
+          btn.style.padding = '7px 10px';
+          btn.style.fontSize = '0.82rem';
+          btn.innerHTML = `
+            <span class="prio-dot prio-${esc(m.priority)}">${esc(m.priority)}</span>
+            <span class="milestone-name-text">${esc(m.name)}</span>
+            ${m.dep ? `<span class="dep-tag">${esc(m.dep)}</span>` : ''}
+          `;
+          btn.addEventListener('click', () => openMilestoneDrawer(m));
+          list.appendChild(btn);
+        });
+      }
+
+      /* Wire up events */
+      document.querySelectorAll('.view-tab').forEach(tab => {
+        tab.addEventListener('click', () => {
+          state.view = tab.dataset.view;
+          document.querySelectorAll('.view-tab').forEach(t => {
+            const active = t.dataset.view === state.view;
+            t.classList.toggle('active', active);
+            t.setAttribute('aria-selected', String(active));
+          });
+          document.getElementById('roadmapSection').classList.toggle('active', state.view === 'roadmap');
+          document.getElementById('directorySection').classList.toggle('active', state.view === 'directory');
+          document.getElementById('datamapSection').classList.toggle('active', state.view === 'datamap');
+        });
+      });
+
+      const searchInput = document.getElementById('searchInput');
+      searchInput.addEventListener('input', () => {
+        state.search = searchInput.value;
+        renderAll();
+      });
+
+      document.getElementById('searchClear').addEventListener('click', () => {
+        state.search = '';
+        searchInput.value = '';
+        renderAll();
+        searchInput.focus();
+      });
+
+      document.querySelectorAll('.filter-chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+          const key = chip.dataset.filter;
+          state[key] = chip.dataset.value;
+          renderAll();
+        });
+      });
+
+      document.querySelectorAll('.legend-item[data-legend-filter]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const key = btn.dataset.legendFilter;
+          const val = btn.dataset.value;
+          state[key] = (state[key] === val) ? 'ALL' : val;
+          renderAll();
+        });
+      });
+
+      document.getElementById('phaseSelect').addEventListener('change', e => {
+        state.phase = e.target.value;
+        renderAll();
+      });
+
+      document.getElementById('resetBtn').addEventListener('click', () => {
+        state.search = '';
+        state.scope = 'ALL';
+        state.priority = 'ALL';
+        state.phase = 'ALL';
+        state.pi = 'ALL';
+        searchInput.value = '';
+        renderAll();
+      });
+
+      document.querySelectorAll('#directoryTable th[data-sort]').forEach(th => {
+        th.addEventListener('click', () => {
+          const key = th.dataset.sort;
+          if (state.sortKey === key) state.sortDir = state.sortDir === 'asc' ? 'desc' : 'asc';
+          else { state.sortKey = key; state.sortDir = 'asc'; }
+          renderDirectory();
+        });
+      });
+
+      document.getElementById('drawerClose').addEventListener('click', closeDrawer);
+      backdrop.addEventListener('click', e => { if (e.target === backdrop) closeDrawer(); });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape' && backdrop.classList.contains('open')) closeDrawer(); });
+
+      initStaticChrome();
+      renderAll();
+    })();
+  </script>
+</body>
+</html>
